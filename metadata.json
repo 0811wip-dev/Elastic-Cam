@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Elastic CAM",
+  "description": "A real-time camera experiment that uses Gemini Live API to detect your hands and lets you stretch or squeeze your reflection like an elastic sheet.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
